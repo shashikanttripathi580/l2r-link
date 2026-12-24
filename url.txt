@@ -1,1 +1,1 @@
-https://watts-interior-visitors-contractors.trycloudflare.com
+https://api.trycloudflare.com
